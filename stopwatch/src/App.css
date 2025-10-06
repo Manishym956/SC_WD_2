@@ -1,0 +1,127 @@
+/* Container */
+#root {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 3rem;
+  text-align: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.25rem;
+  width: 100%;
+}
+
+/* Header */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: .25rem;
+}
+
+.title {
+  font-size: 3rem;
+  font-weight: 800;
+  letter-spacing: .02em;
+}
+
+.subtitle {
+  color: #888;
+  font-size: .95rem;
+}
+
+/* Timer */
+.timer {
+  font-variant-numeric: tabular-nums;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  font-weight: 700;
+  padding: 1rem 1.5rem;
+  border-radius: 16px;
+  background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(255,255,255,.02));
+  border: 1px solid rgba(255,255,255,.12);
+  box-shadow: 0 8px 32px rgba(0,0,0,.25), inset 0 1px 0 rgba(255,255,255,.05);
+}
+
+/* Controls */
+.controls {
+  display: flex;
+  gap: .75rem;
+}
+
+.btn {
+  border-radius: 12px;
+  border: 1px solid rgba(255,255,255,.12);
+  padding: .7em 1.2em;
+  background-color: #1e1f25;
+  color: inherit;
+  transition: transform .08s ease, box-shadow .2s ease, border-color .2s ease;
+}
+
+.btn:hover {
+  border-color: #646cff;
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: .6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.btn.primary { background: linear-gradient(180deg, #646cff, #4f54f5); }
+.btn.warning { background: linear-gradient(180deg, #ff8c66, #ff6a3d); }
+.btn.success { background: linear-gradient(180deg, #66d38e, #2fb86e); }
+
+/* Laps */
+.laps {
+  width: 100%;
+  margin-top: .5rem;
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,.12);
+  background: rgba(255,255,255,.03);
+  overflow: hidden;
+}
+
+.laps-header,
+.lap {
+  display: grid;
+  grid-template-columns: 64px 1fr 1fr;
+  gap: .75rem;
+  padding: .9rem 1rem;
+  align-items: center;
+}
+
+.laps-header {
+  font-weight: 700;
+  background: rgba(255,255,255,.04);
+}
+
+.laps ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  max-height: 340px;
+  overflow: auto;
+}
+
+.lap:not(:last-child) {
+  border-bottom: 1px solid rgba(255,255,255,.08);
+}
+
+.lap.fastest {
+  background: linear-gradient(90deg, rgba(47,184,110,.15), transparent 60%);
+}
+
+.muted {
+  color: #9aa0a6;
+}
+
+/* Footer */
+.footer {
+  color: #9aa0a6;
+  font-size: .9rem;
+  margin-top: .5rem;
+}
